@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #302c27;
+    color: #797979;
+    font-family: "Arimo", sans-serif;
+    font-weight: 400;
+}
+
+header{
+    padding: 2rem;
+    background-color: rgb(34, 43, 43);
+    text-align: center;
+}
+
+main{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+h2{
+    color:darkslategrey;
+    font-size: 20px;
+}
+
+
+input[type="radio"], input[type="checkbox"]{
+    accent-color: rgba(8, 54, 107, 0.548) ;
+}
+
+input[type="text"], input[type="password"],
+input[type="email"] 
+{
+    width: 100%;
+    padding: 7px;
+    border: 3px solid rgba(8, 54, 107, 0.548);
+    outline: none;
+    border-radius: 50px;
+    background-color: transparent;
+
+}
+
+input::placeholder{
+    color: rgb(41, 75, 41);
+}
+
+select{
+    cursor: pointer;
+    background-color: #302c27;
+    border-radius: 7px;
+    padding: 4px;
+    color: white;
+}
+
+img{
+    width: 5rem;
+    border-radius: 5px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: #1b1b1b3b;
+    padding: 1rem;
+}
+
+td{
+    color: white;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+tfoot td{
+    background-color: rgba(74, 75, 77, 0.856);
+}
+
+details{
+    background-color: #413f3f;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+summary{
+    color: white;
+    cursor: pointer;
+}
+
+ol{
+    margin-left: 1.5rem;
+}
